@@ -1,2 +1,2 @@
 # .github
-Стартовый репозиторий
+<https://skillbox.ru/media/code/yazyk-razmetki-markdown-shpargalka-po-sintaksisu-s-primerami/>
